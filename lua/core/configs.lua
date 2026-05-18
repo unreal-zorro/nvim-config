@@ -13,6 +13,7 @@ vim.opt.clipboard = "unnamedplus"
 vim.opt.shiftwidth = 4
 vim.opt.tabstop = 4
 vim.opt.softtabstop = 4
+vim.opt.expandtab = true
 
 -- Other
 vim.opt.scrolloff = 8
@@ -30,3 +31,7 @@ vim.opt.fillchars = {
 	foldsep = "│",
 	foldclose = "▸",
 }
+
+-- Automatically append a final empty string/newline at the end of the file
+vim.o.fixendofline = true
+vim.o.endofline = true
